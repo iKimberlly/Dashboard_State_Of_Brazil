@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dashboard — State of Data Brasil
 
 Painel interativo em Streamlit com as bases tratadas State of Data Brasil 2022, 2023 e 2024.
@@ -18,3 +19,6 @@ O painel usa `data/bases_state_of_data.xlsx`. O arquivo `Limpado(1).xlsx` foi in
 - `app.py`: aplicação Streamlit.
 - `data/bases_state_of_data.xlsx`: bases tratadas dos três anos.
 - `.streamlit/config.toml`: tema claro e paleta verde.
+=======
+# Dashboard_State_Of_Brazil
+>>>>>>> a3e718438cd00fccbae5a8d8715fa105e8201dae
